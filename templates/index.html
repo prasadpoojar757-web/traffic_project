@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Traffic Digital Twin</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+<body>
+
+<div class="app-container">
+
+    <h2>🚦 Smart Traffic Digital Twin</h2>
+
+    <input type="text" id="source" placeholder="Enter Source Location">
+    <input type="text" id="destination" placeholder="Enter Destination">
+
+    <button onclick="predictTraffic()">Start Journey</button>
+
+    <div id="results"></div>
+
+    <div id="map"></div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
